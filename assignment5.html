@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 5 - Digital Persona</title>
+  <style>
+    @font-face {
+      font-family: "SiteFont";
+      src: url("FFFForward-Slim.ttf") format("truetype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    html { zoom: .66; scroll-behavior: smooth; }
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 60px;
+      background: linear-gradient(#2a2623, #161412 70%);
+      color: #ffffff;
+      font-family: "SiteFont", "Courier New", monospace;
+      font-size: 1.2rem;
+      line-height: 1.7;
+      letter-spacing: .02em;
+      min-height: 100vh;
+    }
+
+    .menu-link {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 60;
+      font-size: 1.3rem;
+      color: #fff;
+      text-decoration: none;
+      background: rgba(0, 0, 0, .55);
+      border: 3px solid #29b6f6;
+      padding: 4px 18px;
+      transition: transform .12s ease, background .12s ease;
+    }
+    .menu-link:hover {
+      background: #29b6f6;
+      color: #000;
+      transform: translateY(-3px) rotate(-3deg);
+    }
+    .menu-link:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+    .wrap { max-width: 1100px; margin: 0 auto; }
+
+    h1 {
+      margin: 24px 0 12px;
+      font-size: clamp(2rem, 6vw, 4rem);
+      font-weight: normal;
+      text-transform: uppercase;
+      line-height: 1.1;
+      text-shadow: 1px 1px 0 #000, 2px 2px 0 #000, 3px 3px 0 #000, 4px 4px 0 #000;
+    }
+
+    h2 {
+      margin: 20px 0 28px;
+      max-width: 22em;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: normal;
+      color: #ff4d6a;
+      line-height: 1.5;
+      letter-spacing: .04em;
+    }
+
+    .embed-card {
+      margin: 0 0 32px;
+      padding: 12px;
+      background: #1c1c1c;
+      border: 4px solid #ff4d6a;
+      border-radius: 12px;
+    }
+    .embed-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.5rem;
+      font-weight: normal;
+    }
+    .embed-card p { margin: 0 0 12px; }
+    .embed-card a { color: #29b6f6; }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+    }
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .embed-card .source {
+      margin: 10px 0 0;
+      font-size: 1rem;
+      color: #cfcfcf;
+    }
+
+    .refs p {
+      padding-left: 2em;
+      text-indent: -2em;
+      word-break: break-word;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .menu-link { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="menu-link" href="index.html">Menu</a>
+
+  <div class="wrap">
+    <h1>Assignment 5 - Digital Persona</h1>
+
+    <h2>Your Digital Persona: Becoming the Better User</h2>
+
+    <div class="embed-card">
+      <h3>Video</h3>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/pVo2MYrcWIo" title="My Digital Persona management process" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p class="source">Source: <a href="https://youtu.be/pVo2MYrcWIo" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+
+    <div class="embed-card">
+      <h3>How I Manage My Digital Persona</h3>
+      <p>I manage my digital persona by simply being aware of my surroundings and not being oblivious. I keep up with the latest news and developments about the digital spaces at my disposal, e.g., reading ICTDO’s latest cybersecurity advisory embedded on the home page of the UPOU MyPortal, or the latest news about unorthodox social engineering attacks. This makes me look at things from a counterintelligence perspective, where I look into the minds of my potential adversaries and address vulnerabilities on my end accordingly. A great way to do reconnaissance on the playing field is by recognizing that one’s digital identity comes with its own digital footprint, and that a digital footprint cannot be retrieved if you don’t leave it in the first place. We, especially us UPOU students, should be aware of the means of retrieving information, especially when the world is changing this fast; we have to adapt with it. The world is now more intelligent, autonomous, and thus fragile, all with a lower skill barrier because agentic tools like AI can now chain together misconfigurations, spot vulnerabilities, and scale campaigns faster. The possibilities are endless (a prime example is the October 2026 PHP2Shell vulnerability, which prompted organizations like our very own UPOU MyPortal to shut down temporarily). It might well only require AI models with no refusal vectors (abliterated models), open source educational code on repositories like GitHub used maliciously, or the vast libraries the internet has in store for reverse engineering sensitive information. Technology has never been more powerful. AI, with its unparalleled compute, data, and resources, can pretty much guarantee mass ruination in the wrong hands. On December 2, 2026, nine tech giants (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle) issued a joint statement urging a faster move to post-quantum cryptography, as AI research had begun exposing weaknesses in some of today’s encryption. The entirety of digital space, like banks and e-commerce, relies on encryption algorithms; if AI evolves faster than expected and finds a fast way to break them, it would have repercussions on worldwide security. Looking at the world’s chaotic rate of change from this perspective, your digital transformation is just one of the multidisciplinary practices that becomes second nature to you. Just being aware and going along with what the world’s rapid change can offer contributes to your own personal safety and security. It makes us realize that there are lots of good “hackers” out there, but it urges us to strive towards the goal of ultimately becoming the better user.</p>
+    </div>
+
+    <div class="embed-card refs">
+      <h3>References</h3>
+      <p>Anthropic. (2026, December 2). <i>Joint statement on transition to post-quantum cryptography</i>. Retrieved December 13, 2026, from <a href="https://anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">https://anthropic.com/news/joint-statement-post-quantum-cryptography</a></p>
+      <p>watchTowr. (2026). <i>PHP remote code execution (“PHP2Shell” CVE-2026-109618 &amp; CVE-2026-109619)</i>. Retrieved December 13, 2026, from <a href="https://watchtowr.com/intelligence/php-remote-code-execution-php2shell/" target="_blank" rel="noopener">https://watchtowr.com/intelligence/php-remote-code-execution-php2shell/</a></p>
+    </div>
+  </div>
+
+</body>
+</html>
